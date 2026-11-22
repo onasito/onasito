@@ -20,12 +20,12 @@ Full-stack developer with a passion for machine learning, building scalable web 
 <!--START_SECTION:waka-->
 
 ```txt
-From: 13 November 2026 - To: 20 November 2026
+From: 14 November 2026 - To: 21 November 2026
 
-TypeScript   6 hrs 22 mins         ██████████████████▒░░░░░░   73.18 %
-CSS          1 hr 57 mins          █████▓░░░░░░░░░░░░░░░░░░░   22.50 %
-Prisma       19 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   03.81 %
-HTML         1 min                 ░░░░░░░░░░░░░░░░░░░░░░░░░   00.24 %
+TypeScript   2 hrs 45 mins         ██████████████████░░░░░░░   71.64 %
+CSS          54 mins               █████▓░░░░░░░░░░░░░░░░░░░   23.33 %
+Prisma       10 mins               █▒░░░░░░░░░░░░░░░░░░░░░░░   04.71 %
+Bash         0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.25 %
 ```
 
 <!--END_SECTION:waka-->
